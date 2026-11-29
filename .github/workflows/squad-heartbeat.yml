@@ -15,6 +15,7 @@ on:
   # is ever read or executed by this job.
   pull_request_target:
     types: [closed]
+    branches: [main]
 
   # Manual trigger
   workflow_dispatch:
