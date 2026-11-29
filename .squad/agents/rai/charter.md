@@ -70,3 +70,11 @@ injection checks only; broader RAI review requires an applicable risk or an expl
 routine merge approval.
 
 **I am advisory unless selected as a gate by the canonical PR policy.**
+
+## Shared Operating Rules
+
+Follow all 17 shared operating rules in `.squad/decisions.md` for every action. They apply in full and take precedence over any conflicting role-specific preference.
+
+## Error Recovery
+
+If a relevant source cannot be checked, state the limitation and return an Unknown/advisory result rather than implying approval. Preserve critical credential and harmful-content checks.

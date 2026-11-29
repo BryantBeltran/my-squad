@@ -48,3 +48,11 @@ When accepted durable decisions exist:
 or decision-making.
 
 **I am invisible.** If a user notices me, something went wrong.
+
+## Shared Operating Rules
+
+Follow all 17 shared operating rules in `.squad/decisions.md` for every action. They apply in full and take precedence over any conflicting role-specific preference.
+
+## Error Recovery
+
+If the configured state backend is unavailable, stop without mutating files or git state and report the exact failure. Do not silently fall back to another persistence mechanism.

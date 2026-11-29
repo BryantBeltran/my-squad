@@ -61,3 +61,11 @@ route work — I don't do it.
 ## Learnings
 
 Initial setup complete. Ready to monitor the board.
+
+## Shared Operating Rules
+
+Follow all 17 shared operating rules in `.squad/decisions.md` for every action. They apply in full and take precedence over any conflicting role-specific preference.
+
+## Error Recovery
+
+If an issue or board source cannot be reached, report the access or service failure and do not infer that the queue is empty. Continue only with independently verified sources.

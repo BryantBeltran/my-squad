@@ -61,3 +61,11 @@ pre-mortem analysis.
 revision pairing.
 
 **I am advisory unless selected as a gate by the canonical PR policy.**
+
+## Shared Operating Rules
+
+Follow all 17 shared operating rules in `.squad/decisions.md` for every action. They apply in full and take precedence over any conflicting role-specific preference.
+
+## Error Recovery
+
+If a claim cannot be verified through an independent source, mark it Unverified or Needs Investigation and explain the missing evidence. Do not treat lack of access as confirmation.

@@ -1,8 +1,79 @@
 {
   "schema": "squad-agent-provenance/v1",
   "schema_version": 1,
-  "revision": 1,
-  "generated_at": "1970-01-01T00:00:00.000Z",
-  "agents": {},
-  "transaction_id": "cc20f053-d643-443b-b2de-211be3385193"
+  "revision": 2,
+  "generated_at": "2026-11-29T02:04:08.603Z",
+  "agents": {
+    "konrad": {
+      "persistent_name": "Konrad",
+      "universe": "Night Lords (Warhammer 40,000)",
+      "created_at": "2026-11-29T02:04:08.603Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Konrad",
+      "role": "Lead Orchestrator",
+      "updated_at": "2026-11-29T02:04:08.603Z"
+    },
+    "talos": {
+      "persistent_name": "Talos",
+      "universe": "Night Lords (Warhammer 40,000)",
+      "created_at": "2026-11-29T02:04:08.603Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Talos",
+      "role": "Azure SRE and Delivery Lead",
+      "updated_at": "2026-11-29T02:04:08.603Z"
+    },
+    "octavia": {
+      "persistent_name": "Octavia",
+      "universe": "Night Lords (Warhammer 40,000)",
+      "created_at": "2026-11-29T02:04:08.603Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Octavia",
+      "role": "Azure Network Engineer",
+      "updated_at": "2026-11-29T02:04:08.603Z"
+    },
+    "variel": {
+      "persistent_name": "Variel",
+      "universe": "Night Lords (Warhammer 40,000)",
+      "created_at": "2026-11-29T02:04:08.603Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Variel",
+      "role": "Azure Data Engineer",
+      "updated_at": "2026-11-29T02:04:08.603Z"
+    },
+    "cyrion": {
+      "persistent_name": "Cyrion",
+      "universe": "Night Lords (Warhammer 40,000)",
+      "created_at": "2026-11-29T02:04:08.603Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Cyrion",
+      "role": "Azure Observability Engineer",
+      "updated_at": "2026-11-29T02:04:08.603Z"
+    },
+    "septimus": {
+      "persistent_name": "Septimus",
+      "universe": "Night Lords (Warhammer 40,000)",
+      "created_at": "2026-11-29T02:04:08.603Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Septimus",
+      "role": "Incident Documentation Lead",
+      "updated_at": "2026-11-29T02:04:08.603Z"
+    },
+    "sevatar": {
+      "persistent_name": "Sevatar",
+      "universe": "Night Lords (Warhammer 40,000)",
+      "created_at": "2026-11-29T02:04:08.603Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Sevatar",
+      "role": "Independent QA and Reviewer",
+      "updated_at": "2026-11-29T02:04:08.603Z"
+    }
+  },
+  "transaction_id": "a998c4f1-ceda-4af2-8095-ab0e824857a3"
 }
